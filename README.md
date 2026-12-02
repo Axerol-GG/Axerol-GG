@@ -33,7 +33,7 @@ Here are some of the projects I've been working on:
 
 ## 📄 Resume
 You can download my resume here:
-[Download Resume (PDF)](./CV_Sebastian_Molina_Navarro.pdf)
+[Download Resume (PDF)](https://github.com/Axerol-GG/Axerol-GG/blob/main/CV_Sebastian_Molina_Navarro.pdf)
 
 ---
 
